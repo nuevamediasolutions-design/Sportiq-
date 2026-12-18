@@ -1,0 +1,59 @@
+<!doctype html><html lang="ml"><meta charset="utf-8">
+<link rel="stylesheet" href="node_modules/@fontsource/anek-malayalam/500.css">
+<link rel="stylesheet" href="node_modules/@fontsource/anek-malayalam/700.css">
+<link rel="stylesheet" href="node_modules/@fontsource/anek-malayalam/800.css">
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;background:#17060a;color:#fff4e3;font-family:"Anek Malayalam";font-weight:700}
+#bg{position:absolute;inset:0;background:radial-gradient(circle at 80% 12%,#7d1222 0,#3d0a14 38%,#17060a 78%)}
+#ball{position:absolute;left:560px;top:980px;width:1000px;height:1000px;opacity:.55}
+#prog{position:absolute;left:0;top:0;height:12px;background:#ffb52e}
+.tag{position:absolute;left:72px;top:150px;font-size:40px;background:#ffb52e;color:#17060a;padding:14px 28px 8px;font-weight:800}
+.ai{position:absolute;right:72px;top:150px;font-size:50px;font-weight:800;line-height:1.5}.ai b{color:#ffb52e}
+.sc{position:absolute;left:72px;right:72px;top:290px;height:1000px;display:none}
+.k{font-size:56px;color:#ffb52e;line-height:1.35}
+.h{font-size:108px;font-weight:800;line-height:1.22}
+.big{font-size:330px;font-weight:800;line-height:1;letter-spacing:-8px}
+.num{font-size:210px;font-weight:800;line-height:1;color:#ffb52e;letter-spacing:-4px}
+.card{background:#fff4e3;color:#2a0810;padding:34px 40px 22px;margin-top:26px;font-size:66px;font-weight:800;line-height:1.3}
+.card small{display:block;font-size:42px;font-weight:700;color:#9a1a2e}
+.row{display:flex;gap:28px}.row .card{flex:1}
+.a{will-change:transform}
+#cap{position:absolute;left:60px;right:60px;top:1345px;text-align:center;font-size:66px;line-height:1.4;font-weight:800}
+#cap span{display:inline-block;padding:6px 14px 0;color:#fff4e3}
+#cap span.on{background:#ffb52e;color:#17060a}
+#src{position:absolute;left:72px;top:1590px;font-size:30px;font-weight:500;opacity:.8}
+</style>
+<div id="bg"></div>
+<svg id="ball" viewBox="-100 -100 200 200"><defs><radialGradient id="g" cx=".35" cy=".3"><stop offset="0" stop-color="#d22a3f"/><stop offset="1" stop-color="#5a0c18"/></radialGradient></defs>
+<circle r="98" fill="url(#g)"/><g id="seam" stroke="#ffe9cc" fill="none"><path d="M-14-97Q22 0-14 97M14-97Q50 0 14 97" stroke-width="1.5"/><path d="M0-97Q36 0 0 97" stroke-width="13" stroke-dasharray="2 6" opacity=".85"/></g></svg>
+<div id="prog"></div><div class="tag">ക്രിക്കറ്റ് · ഉറപ്പായ വാർത്ത</div><div class="ai">SPORTIQ <b>24</b></div>
+
+<div class="sc" data-s="0" data-e="6.93"><div class="big a" data-t="0">RCB</div><div class="h a" data-t="0">പുതിയ<br>ഉടമകൾക്ക്</div><div style="height:6px"></div><div class="k a" data-t="3.2">വില</div><div class="num a" data-t="3.7">₹<span id="n"></span></div><div class="h a" data-t="5.6">കോടി</div></div>
+<div class="sc" data-s="6.93" data-e="10.28"><div class="k a" data-t="6.95">വിറ്റത്</div><div class="h a" data-t="7.1">യുണൈറ്റഡ് സ്പിരിറ്റ്സ്</div><div class="card a" data-t="7.6"><small>മാതൃകമ്പനി</small>ഡിയാജിയോ</div></div>
+<div class="sc" data-s="10.28" data-e="18.2"><div class="k a" data-t="10.3">വാങ്ങിയത്</div><div class="h a" data-t="11.8">4 കമ്പനികൾ</div><div class="card a" data-t="13.4">ആദിത്യ ബിർള ഗ്രൂപ്പ്</div><div class="card a" data-t="14.6">ടൈംസ് ഓഫ് ഇന്ത്യ ഗ്രൂപ്പ്</div><div class="card a" data-t="15.8">ബോൾട്ട് വെഞ്ചേഴ്സ്</div><div class="card a" data-t="17.05">ബ്ലാക്ക്‌സ്റ്റോൺ</div></div>
+<div class="sc" data-s="18.2" data-e="23.16"><div class="k a" data-t="18.2">ഇടപാടിൽ ഉള്ളത്</div><div class="row"><div class="card a" data-t="18.3"><small>IPL</small>പുരുഷ ടീം</div><div class="card a" data-t="19.5"><small>WPL</small>വനിതാ ടീം</div></div><div style="height:80px"></div><div class="big a" data-t="21" style="color:#ffb52e">100%</div><div class="h a" data-t="21.8">ഉടമസ്ഥാവകാശം</div></div>
+<div class="sc" data-s="23.16" data-e="27.02"><div class="h a" data-t="23.2">പുതിയ നേതൃത്വം</div><div class="card a" data-t="23.5" style="font-size:88px;padding:50px 44px 34px"><small>ചെയർമാൻ</small>ആര്യമാൻ ബിർള</div><div class="card a" data-t="25.1" style="font-size:88px;padding:50px 44px 34px"><small>വൈസ് ചെയർമാൻ</small>സത്യൻ ഗജ്‌വാനി</div></div>
+<div class="sc" data-s="27.02" data-e="31.16"><div class="h a" data-t="27.05">ഇനി എന്ത്?</div><div class="card a" data-t="27.4"><small>BCCI</small>അനുമതി കിട്ടി</div><div class="card a" data-t="29.15"><small>മാനേജ്മെന്റ്</small>നിലവിലെ ടീം തുടരും</div></div>
+<div class="sc" data-s="31.16" data-e="99"><div class="h a" data-t="31.2" style="font-size:138px">പുതിയ ഉടമകൾ<br>RCB-യെ<br><span style="color:#ffb52e">മാറ്റുമോ?</span></div><div class="card a" data-t="33.5" style="font-size:80px">കമന്റ് ചെയ്യൂ<small>ഫോളോ: @sportiq_24</small></div></div>
+<div id="cap"></div><div id="src">ഉറവിടം: CricTracker · 18 ഡിസംബർ 2026 · AI ശബ്ദം</div>
+<script>
+const C=[[["കോഹ്ലിയുടെ",.137],["RCB",.64],["ഇനി",1.44]],[["പുതിയ",1.76],["മുതലാളിമാർക്ക്!",2.04]],[["വില",3.28],["16,660",3.84],["കോടി",5.84],["രൂപ!",6.16]],
+[["വിറ്റത്,",6.96],["ഡിയാജിയോയുടെ",7.68],["കീഴിലുള്ള",8.4]],[["യുണൈറ്റഡ്",9],["സ്പിരിറ്റ്സ്.",9.44]],[["വാങ്ങിയത്",10.32],["ഒരാളല്ല,",11.04]],[["നാല്",11.84],["കമ്പനികൾ",12.24],["ചേർന്ന്.",12.72]],
+[["ആദിത്യ",13.44],["ബിർള",13.84],["ഗ്രൂപ്പ്,",14.16]],[["ടൈംസ്",14.64],["ഓഫ്",14.96],["ഇന്ത്യ",15.08],["ഗ്രൂപ്പ്,",15.36]],[["ബോൾട്ട്",15.84],["വെഞ്ചേഴ്സ്,",16.16]],[["പിന്നെ",16.773],["ബ്ലാക്ക്‌സ്റ്റോൺ.",17.12]],
+[["IPL",18.24],["ടീം",18.56],["മാത്രമല്ല,",18.76]],[["വനിതാ",19.52],["ടീമും",19.92],["ഇതിൽ",20.24],["പെടും.",20.44]],[["നൂറ്",21.04],["ശതമാനം",21.36],["ഉടമസ്ഥാവകാശം!",21.92]],
+[["പുതിയ",23.2],["ചെയർമാൻ",23.52]],[["ആര്യമാൻ",24.08],["ബിർള.",24.56]],[["വൈസ്",25.093],["ചെയർമാൻ",25.36]],[["സത്യൻ",25.84],["ഗജ്‌വാനി.",26.16]],[["BCCI-യുടെ",27.04],["അനുമതിയും",27.84]],[["കിട്ടിക്കഴിഞ്ഞു.",28.32]],
+[["നിലവിലെ",29.12],["മാനേജ്മെന്റ്",29.52]],[["ടീം",30],["തന്നെ",30.24],["തുടരും.",30.48]],[["പുതിയ",31.189],["ഉടമകൾ",31.467]],[["RCB-യെ",32.08],["മാറ്റുമോ?",32.64]],[["നിങ്ങളുടെ",33.44],["അഭിപ്രായം",33.72]],[["കമന്റ്",34.2],["ചെയ്യൂ!",34.48]]];
+const $=s=>document.querySelector(s),D=36.5,cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-x,4);
+let last='';
+window.seek=t=>{
+ $('#prog').style.width=1080*t/D+'px';
+ $('#ball').style.transform=`translateX(${-t*9}px) rotate(${-t*14}deg)`;
+ $('#bg').style.transform=`scale(${1+.04*(1+Math.sin(t*.5))})`;
+ document.querySelectorAll('.sc').forEach(s=>s.style.display=t>=+s.dataset.s&&t<+s.dataset.e?'block':'none');
+ document.querySelectorAll('.a').forEach(a=>{const p=eo(cl((t-a.dataset.t)/.4));const z=+a.dataset.t===0?1:p;a.style.opacity=z;a.style.transform=`translateX(${(1-z)*-90}px)`});
+ $('#n').textContent=Math.round(16660*eo(cl((t-3.7)/1.6))).toLocaleString('en-IN');
+ let i=0;C.forEach((g,k)=>{if(t>=g[0][1]-.04)i=k});let j=0;C[i].forEach((w,k)=>{if(t>=w[1]-.04)j=k});
+ const key=i+'-'+j;if(key!==last){last=key;$('#cap').innerHTML=C[i].map((w,k)=>`<span class="${k===j?'on':''}">${w[0]}</span>`).join(' ')}
+};seek(0);
+</script></html>
