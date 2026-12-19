@@ -29,3 +29,22 @@ The music is original, drawn in code, costs no credits, and drops under the voic
 
 ## Daily football results reel (08:00 every day)
 `scores.py` has the scenes: `league()` (up to 5 matches a scene) and `big()`; `examples/scores_layout.py` shows the layout, tag and colours to keep every day.
+
+## Growth rules for every script (the user, 19 December 2026: the page has few followers; make reels with strong hooks that engage people and win followers)
+Aim, in this order: people stay past 3 seconds, watch to the end, send it to a friend, then follow.
+
+1. HOOK, first 2 seconds, voice and screen together. Start in the middle of the story: the most surprising TRUE number, contradiction or open question. Never start with a date, a greeting, "today's news" or the channel's name. Pick a different type each time:
+   - contradiction: "28 കോടിയുടെ റെക്കോർഡ്, പക്ഷേ മലയാളികൾക്ക് നിരാശ!"
+   - open question: "ബ്ലാസ്റ്റേഴ്സ് ശരിക്കും ആരുടേത്?"
+   - shock number: "312 റൺസ് വേണം. നഷ്ടമായത് ഒരേയൊരു വിക്കറ്റ്!"
+   - consequence for the fan: what this result means for YOUR team tonight
+   - who or what is it: hold the name back for 5 seconds, then reveal it
+   Write three hooks, keep the strongest. The first screen carries it in at most 5 big words, readable without sound. The hook must be fully answered in the reel: no false or exaggerated claim.
+2. HOLD. A new fact or turn every 5 to 7 seconds. Say early that something is coming ("അവസാനത്തെ ഫലമാണ് ഞെട്ടിച്ചത്") and give it near the end. Cut every sentence that adds nothing; shorter is better than padded.
+3. TALK. One question fans truly argue about, with two clear sides ("ഗില്ലോ കോഹ്ലിയോ?"), or a score prediction before a match. Not "tell us your opinion". No "tag 3 friends", "share if you agree" or "comment YES": Instagram counts these as engagement bait.
+4. SEND. Each reel holds one thing a fan would send to a friend: a stat that wins an argument, or a moment a rival fan must see.
+5. FOLLOW. End with a reason, not a plea: what comes next and when ("നാളെ രാവിലെ 8-ന് എല്ലാ സ്കോറും ഇവിടെ"; the next episode's name). Only promise what is really planned.
+6. TOPIC ORDER. Kerala Blasters and Malayali players first (so far by far the best reach on this page), then India cricket, then the big clubs with many fans in Kerala, then the rest. When the Blasters have played, the morning results reel opens with them, and the next 18:00 reel is about them.
+7. CAPTION. The hook as the first line, then one fact, the question, the follow reason. Five exact hashtags.
+
+LEARN. Before choosing topics, the evening run reads the last 15 reels' numbers: COMPOSIO_PROXY_EXECUTE, toolkit_slug instagram, GET /me/media, query fields=caption,timestamp,like_count,comments_count,insights.metric(reach,views,saved,shares,ig_reels_avg_watch_time,total_interactions), limit=15. Compare only reels at least 20 hours old: reach, shares and average watch time against the reel's length. Do more of what the best three did and drop what the worst three did, and tell the user in one line what was learned. If the series stays far below the other reels after 4 episodes, say so and suggest a change.
