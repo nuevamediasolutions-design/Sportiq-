@@ -22,3 +22,7 @@ Same look for every reel: tag top left, SPORTIQ 24 top right, highlighted captio
 Pictures: files the owner has put in kit/assets, and freely licensed photos of places and things (stadium, city, trophy) from
 Wikimedia Commons with a credit on the picture: photo(T(i), "file.jpg", 620, "Photo: author, CC BY-SA 4.0"). No player photos, club crests
 or league logos taken from the web; those come only from kit/assets.
+
+## Background music (every reel, the user asked for it on 19 December 2026)
+After `shoot.py NAME full`: `python3 music.py NAME "hit,times" "cheer,times"` (seconds; hits at big reveals, cheers at goals; both may be empty), then `bash mix.sh NAME`.
+The music is original, drawn in code, costs no credits, and drops under the voice by itself. Do not use songs from the web.
