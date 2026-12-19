@@ -26,3 +26,6 @@ or league logos taken from the web; those come only from kit/assets.
 ## Background music: REQUIRED on every reel (the user, 19 December 2026: never forget it)
 After `shoot.py NAME full`: `python3 music.py NAME "hit,times" "cheer,times"` (seconds; hits at big reveals, cheers at goals; both may be empty), then `bash mix.sh NAME`.
 The music is original, drawn in code, costs no credits, and drops under the voice by itself. Do not use songs from the web.
+
+## Daily football results reel (08:00 every day)
+`scores.py` has the scenes: `league()` (up to 5 matches a scene) and `big()`; `examples/scores_layout.py` shows the layout, tag and colours to keep every day.
