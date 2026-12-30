@@ -5,7 +5,7 @@ m=d['media'][0]
 subprocess.run(['curl','-sSf','-o',name+'.mp3',m['url']],check=True)
 txt=re.sub(r'\[[^\]]*\]','',m['prompt']).split()
 L=m['duration_secs']
-o=subprocess.run(['ffmpeg','-hide_banner','-i',name+'.mp3','-af','silencedetect=-35dB:0.12','-f','null','-'],capture_output=True,text=True).stderr
+o=subprocess.run(['ffmpeg','-hide_banner','-i',name+'.mp3','-af','silencedetect='+os.environ.get('SIL','-35dB:0.12')+'','-f','null','-'],capture_output=True,text=True).stderr
 S=[float(x) for x in re.findall(r'silence_start: ([\d.]+)',o)];E=[float(x) for x in re.findall(r'silence_end: ([\d.]+)',o)]
 P=[(a,b) for a,b in zip(S,E)]
 head=P[0][1] if P and P[0][0]<.1 else 0
